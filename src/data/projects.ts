@@ -53,14 +53,15 @@ const projects: Project[] = [
     liveUrl: "https://inte-pank.vercel.app/",
   },
   {
-    id: "vaderappen",
-    title: "Väderappen",
+    id: "soundshelf",
+    title: "SoundShelf",
     description:
-      "En väderapplikation som visar aktuell väderinformation från ett API.",
-    technologies: ["JavaScript", "API", "HTML", "CSS"],
-    image: "/images/projects/vaderappen.jpg",
+  "En musiklogg där du kan samla album, följa vad du lyssnar på och ge betyg och skriva anteckningar. Du kan lägga till, redigera och ta bort album samt filtrera samlingen efter lyssningsstatus. Ditt filterval sparas även när du laddar om sidan.",
+technologies: ["React", "TypeScript", "Vite", "React Router", "CSS"],
+    image: "/images/projects/soundshelf.png",
     githubUrl: "",
-    liveUrl: "",
+    liveUrl:
+      "https://react-assignment-2-questlog-8ehkg9ri6-kickzon.vercel.app/",
   },
   {
     id: "receptsokaren",
