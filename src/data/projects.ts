@@ -56,8 +56,8 @@ const projects: Project[] = [
     id: "soundshelf",
     title: "SoundShelf",
     description:
-  "En musiklogg där du kan samla album, följa vad du lyssnar på och ge betyg och skriva anteckningar. Du kan lägga till, redigera och ta bort album samt filtrera samlingen efter lyssningsstatus. Ditt filterval sparas även när du laddar om sidan.",
-technologies: ["React", "TypeScript", "Vite", "React Router", "CSS"],
+      "En musiklogg där du kan samla album, följa vad du lyssnar på och ge betyg och skriva anteckningar. Du kan lägga till, redigera och ta bort album samt filtrera samlingen efter lyssningsstatus. Ditt filterval sparas även när du laddar om sidan.",
+    technologies: ["React", "TypeScript", "Vite", "React Router", "CSS"],
     image: "/images/projects/soundshelf.png",
     githubUrl: "",
     liveUrl:
